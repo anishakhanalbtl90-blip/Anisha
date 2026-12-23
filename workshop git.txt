@@ -1,0 +1,22 @@
+to check if git is there or not (git --version)  in command prompt
+
+now in gif bash
+ (ls) it list all data 
+(pwd) location tha hunxa 
+aba kun folder ma jane like one drive desktop type (cd onedrive) cd change directiory
+(mkdir) make directory type mkdir workshop
+again ls to check 
+mkdir new create new inside workshop  new vanne folder banyo
+cd new cd garexi inside gayem open vo
+pwd kun ma xam herne
+ani (touch) le new file banaune like touch abc.c garexi abc file banyo
+(rmdir) delete garxa folder
+like (rmdir abcd)
+to dlt file (rm) like rm abc.c
+aba new file ma xam tyo dlt garna tyo bahira jana paryo ani code for it (cd ..)
+now rmdir new   jasle dlt gardaina coz tya aru file hunxa so use (rm -r) like rm -r new
+nano Anisha    garda eauta open vayo Anisha vaneko like file ko name 
+ani tesma c ko code lekhna milo like hamle sum ko code lekhem 
+now to save tala dexan shortcut use it 
+for save ctrl 0 and make sure to press enter  and exit ctrl x
+(code .) garepaxi vs code open vayo 
